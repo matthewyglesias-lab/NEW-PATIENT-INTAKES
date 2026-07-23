@@ -1,0 +1,2 @@
+@echo off
+start "IPMG Sanctuary Editorial Care" "%~dp0IPMG_Sanctuary_Offline_Standalone.html"
